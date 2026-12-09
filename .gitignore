@@ -1,0 +1,4 @@
+*.gem
+test-image.jpg
+.bundle/
+vendor/

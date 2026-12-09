@@ -1,0 +1,31 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "remove_ai_content_label"
+require "json"
+
+if ARGV.empty? || ARGV.include?("--help")
+  puts "Usage: remove-ai-content-label [--json] <file> [file...]"
+  exit 0
+end
+
+json = ARGV.delete("--json")
+results = []
+
+ARGV.each do |file|
+  begin
+    result = RemoveAiContentLabel.analyze(file)
+    results << result
+
+    unless json
+      puts "#{result.flagged? ? 'FLAGGED' : 'CLEAN'}\t#{file}\t#{result.matched.join(',')}"
+    end
+  rescue StandardError => e
+    warn "ERROR\t#{file}\t#{e.message}"
+    exit 2
+  end
+end
+
+puts JSON.pretty_generate(results.map(&:to_h)) if json
+
+exit(results.any?(&:flagged?) ? 1 : 0)
