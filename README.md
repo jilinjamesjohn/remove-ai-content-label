@@ -36,3 +36,17 @@ https://removeaicontentlabel.com/
 ## License
 
 MIT
+## Installation
+
+Install the gem from GitHub Packages:
+
+```bash
+gem install remove_ai_content_label \
+  --source https://rubygems.pkg.github.com/jilinjamesjohn
+```
+
+## Project Links
+
+- Website: https://removeaicontentlabel.com/
+- GitHub Repository: https://github.com/jilinjamesjohn/remove-ai-content-label
+- GitHub Package: https://github.com/jilinjamesjohn/remove-ai-content-label/pkgs/rubygems/remove_ai_content_label
