@@ -1,6 +1,6 @@
 # Remove AI Content Label
 
-A lightweight Ruby tool for scanning files for C2PA, XMP and common AI-related metadata markers.
+A lightweight Ruby tool for scanning files for C2PA, XMP and common AI-related metadata markers. [remove AI content labels](https://removeaicontentlabel.com/)
 
 ## Features
 
